@@ -3,7 +3,7 @@
 :computer: **Aprendiz de tecnologia**
 :pencil: **Contenido**
 :eyeglasses: **Geet empedernido**
-:music: **Fan de musica**
+:oncoming_automovile: **Fan de musica**
 :family: **La hija mas feliz del mundo!!**
 
 ### Vias de contacto
