@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**Teffdev7/Teffdev7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+:computer: **Aprendiz de tecnologia**
+:pencil: **Contenido**
+:eyeglasses: **Geet empedernido**
+:music: **Fan de musica**
+:family: **La hija mas feliz del mundo!!**
 
-Here are some ideas to get you started:
+### Vias de contacto
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Website](https://img.shields.io/website?url=https%3A%2F%2Fwww.youtube.com%2F%3Fapp%3Ddesktop%26gl%3DES%26hl%3Des)
+
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/Teffdev7/Teffdev7)
+
+
+
